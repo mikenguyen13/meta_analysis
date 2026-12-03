@@ -1257,14 +1257,24 @@ the missing studies; the honest output is a range of estimates under explicit as
 
 ## Further reading {#sec-publication-bias-reading}
 
-@rothstein2005publication is the standard book-length treatment of publication bias and remains
-valuable for its chapters on each method. @sterne2011recommendations give concise, widely cited
-recommendations on funnel plots and asymmetry tests for medical meta-analyses. For selection
-models, @hedges1992modeling and @vevea1995general are the foundational papers and
-@mcshane2016adjusting a readable evaluation. @andrews2019identification provide the econometric
-perspective on identification. @mathur2020sensitivity develop the sensitivity analysis framework
-and are worth reading for its interpretation. @carter2019correcting is the most comprehensive
-comparison of methods for psychology, and @kvarven2020comparing an instructive empirical check.
-For robust Bayesian meta-analysis, start with @maier2023robust and then @bartos2023robust.
-@brunner2020estimating and @bartos2022zcurve introduce $z$-curve and its replication and
-discovery rates.
+**General references**
+
+- @rothstein2005publication: the standard book-length treatment, valuable for its chapters on each method.
+- @sterne2011recommendations: concise, widely cited recommendations on funnel plots and asymmetry tests for medical meta-analyses.
+
+**Selection models and sensitivity analysis**
+
+- @hedges1992modeling and @vevea1995general: the foundational selection-model papers.
+- @mcshane2016adjusting: a readable evaluation of selection models.
+- @andrews2019identification: the econometric perspective on identification.
+- @mathur2020sensitivity: the sensitivity analysis framework; worth reading for its interpretation.
+
+**Comparisons of methods**
+
+- @carter2019correcting: the most comprehensive comparison of methods for psychology.
+- @kvarven2020comparing: an instructive empirical check.
+
+**Robust Bayesian meta-analysis and $z$-curve**
+
+- @maier2023robust, then @bartos2023robust: robust Bayesian meta-analysis; start with the first.
+- @brunner2020estimating and @bartos2022zcurve: $z$-curve and its replication and discovery rates.

@@ -164,9 +164,12 @@ extracted data and analysis code.
 
 ## Further reading {#sec-conclusion-reading}
 
-The *Cochrane Handbook for Systematic Reviews of Interventions* [@higgins2019cochrane] remains
-the most complete practical reference for reviews of interventions, and
-@borenstein2021introduction is a clear conceptual introduction to the statistics of meta-analysis.
-The documentation and worked examples on the metafor website, and the CRAN Task View on
-Meta-Analysis, track current software. Methodological developments appear in *Research Synthesis
-Methods*, *Psychological Methods*, *Statistics in Medicine*, and the *Journal of Economic Surveys*.
+**References**
+
+- @higgins2019cochrane: the *Cochrane Handbook for Systematic Reviews of Interventions*, the most complete practical reference for reviews of interventions.
+- @borenstein2021introduction: a clear conceptual introduction to the statistics of meta-analysis.
+
+**Keeping current**
+
+- The metafor website (documentation and worked examples) and the CRAN Task View on Meta-Analysis: track current software.
+- *Research Synthesis Methods*, *Psychological Methods*, *Statistics in Medicine*, and the *Journal of Economic Surveys*: where methodological developments appear.

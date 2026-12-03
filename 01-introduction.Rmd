@@ -525,12 +525,22 @@ for their problem; each chapter states what it assumes.
 
 ## Further reading {#sec-introduction-reading}
 
-@borenstein2021introduction is the most accessible full-length introduction to the concepts in
-this chapter, and @cooper2019handbook is the standard reference handbook for research synthesis
-in the social and behavioral sciences. @higgins2019cochrane is the authoritative guide for
-systematic reviews of health interventions. @hedges1985statistical remains the classic statement
-of the statistical theory. For history, @chalmers2002brief is short and readable;
-@gurevitch2018meta surveys the role of meta-analysis across scientific fields. On internal
-meta-analyses, read @Vosgerau_2019 alongside @mcshane2017single for the two sides of the
-argument. @viechtbauer2010conducting and @balduzzi2019how are practical introductions to the two
-main R packages.
+**Core references**
+
+- @borenstein2021introduction: the most accessible full-length introduction to the concepts in this chapter.
+- @cooper2019handbook: standard reference handbook for research synthesis in the social and behavioral sciences.
+- @higgins2019cochrane: authoritative guide to systematic reviews of health interventions.
+- @hedges1985statistical: the classic statement of the statistical theory.
+
+**History**
+
+- @chalmers2002brief: short, readable history.
+- @gurevitch2018meta: survey of the role of meta-analysis across scientific fields.
+
+**Internal meta-analyses**
+
+- @Vosgerau_2019 and @mcshane2017single: the two sides of the argument; read them together.
+
+**Software**
+
+- @viechtbauer2010conducting and @balduzzi2019how: practical introductions to the two main R packages.

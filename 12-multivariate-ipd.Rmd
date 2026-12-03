@@ -471,4 +471,22 @@ Multivariate meta-analysis models several correlated effect sizes per study join
 
 ## Further reading {#sec-mvipd-reading}
 
-@jackson2011multivariate is the standard review of multivariate meta-analysis, with discussion and rejoinder in the same issue; @riley2009multivariate examines the consequences of ignoring within-study correlation, and @jackson2015borrowing quantifies borrowing of strength. For dose-response meta-analysis, start with @greenland1992methods and @orsini2011metaanalysis, then @crippa2016multivariate for the `dosresmeta` software and @crippa2018onestage for the one-stage model. For IPD meta-analysis, @riley2010metaanalysis is a concise introduction, @riley2021individual the comprehensive handbook, @burke2016metaanalysis the definitive comparison of one- and two-stage approaches, and @riley2020individual and @fisher2017metaanalytical the key references on treatment-covariate interactions. @debray2015get review IPD methodology more broadly.
+**Multivariate meta-analysis**
+
+- @jackson2011multivariate: the standard review, with discussion and rejoinder in the same issue.
+- @riley2009multivariate: consequences of ignoring within-study correlation.
+- @jackson2015borrowing: quantifies borrowing of strength.
+
+**Dose-response meta-analysis**
+
+- @greenland1992methods and @orsini2011metaanalysis: start here.
+- @crippa2016multivariate: the `dosresmeta` software.
+- @crippa2018onestage: the one-stage model.
+
+**IPD meta-analysis**
+
+- @riley2010metaanalysis: a concise introduction.
+- @riley2021individual: the comprehensive handbook.
+- @burke2016metaanalysis: the definitive comparison of one- and two-stage approaches.
+- @riley2020individual and @fisher2017metaanalytical: key references on treatment-covariate interactions.
+- @debray2015get: broader review of IPD methodology.

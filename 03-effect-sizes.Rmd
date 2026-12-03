@@ -888,4 +888,22 @@ The most damaging errors in effect size computation are mundane. Standard errors
 
 ## Further reading {#sec-effect-sizes-reading}
 
-@borenstein2021introduction give an accessible treatment of effect size computation for the main designs, with worked formulas, and the Cochrane Handbook [@higgins2019cochrane] covers effect measures for binary, continuous and time-to-event outcomes and the handling of cluster-randomized and crossover trials from a clinical perspective. @morris2002combining remains the reference for combining repeated-measures and independent-groups designs, and @morris2007estimating for pretest-posttest-control designs. @tierney2007practical and its update [@tierney2025practical] are the practical guides to extracting hazard ratios from published survival analyses, @elbourne2002metaanalyses cover crossover trials, and @nakagawa2014meta introduce meta-analysis of variability. For correlations and the psychometric approach, @schmidt2015a is the comprehensive source, @hunter2006implications describes the indirect range restriction correction, and @dahlke2018psychmeta document its implementation in R. The help page of `escalc()` in `metafor` [@viechtbauer2010conducting] is itself a compact reference for dozens of effect size measures, with formulas and original citations.
+**General references**
+
+- @borenstein2021introduction: accessible treatment of effect size computation for the main designs, with worked formulas.
+- @higgins2019cochrane: the Cochrane Handbook on effect measures for binary, continuous and time-to-event outcomes, and on cluster-randomized and crossover trials, from a clinical perspective.
+- @viechtbauer2010conducting: the `escalc()` help page in `metafor` is a compact reference for dozens of effect size measures, with formulas and original citations.
+
+**Specific designs and outcomes**
+
+- @morris2002combining: the reference for combining repeated-measures and independent-groups designs.
+- @morris2007estimating: pretest-posttest-control designs.
+- @tierney2007practical and its update @tierney2025practical: practical guides to extracting hazard ratios from published survival analyses.
+- @elbourne2002metaanalyses: crossover trials.
+- @nakagawa2014meta: meta-analysis of variability.
+
+**Correlations and the psychometric approach**
+
+- @schmidt2015a: the comprehensive source.
+- @hunter2006implications: the indirect range restriction correction.
+- @dahlke2018psychmeta: its implementation in R.

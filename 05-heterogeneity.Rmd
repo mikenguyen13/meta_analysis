@@ -556,4 +556,24 @@ The pitfalls in this area are well documented. Analysts fit fixed-effect meta-re
 
 ## Further reading {#sec-heterogeneity-reading}
 
-@thompson2002how remains the best short guide to doing and interpreting meta-regression, and @higgins2004controlling documents the false-positive problem and the permutation remedy. @viechtbauer2015comparison compares moderator tests in mixed-effects models, and @viechtbauer2007accounting gives an accessible introduction to random- and mixed-effects models for moderator analysis. @rubioaparicio2017analysis study pooled versus separate heterogeneity estimates for categorical moderators, and @lopezlopez2013estimation the precision of $R^2$. @bauer2005probing develop the Johnson–Neyman technique for single-level and multilevel regression. @burnham2004multimodel explain the logic of multimodel inference, and @calcagno2010glmulti describe `glmulti`. @viechtbauer2022location introduce location-scale models for meta-analysis, @vanlissa2023selecting Bayesian regularised meta-regression, and @vanlissa2020small presents MetaForest. The `metafor` paper [@viechtbauer2010conducting] and the package documentation cover the software used throughout.
+**Meta-regression and moderators**
+
+- @thompson2002how: the best short guide to doing and interpreting meta-regression.
+- @higgins2004controlling: the false-positive problem and the permutation remedy.
+- @viechtbauer2015comparison: comparison of moderator tests in mixed-effects models.
+- @viechtbauer2007accounting: accessible introduction to random- and mixed-effects models for moderator analysis.
+- @rubioaparicio2017analysis: pooled versus separate heterogeneity estimates for categorical moderators.
+- @lopezlopez2013estimation: the precision of $R^2$.
+- @bauer2005probing: the Johnson–Neyman technique for single-level and multilevel regression.
+
+**Model selection and newer models**
+
+- @burnham2004multimodel: the logic of multimodel inference.
+- @calcagno2010glmulti: the `glmulti` package.
+- @viechtbauer2022location: location-scale models for meta-analysis.
+- @vanlissa2023selecting: Bayesian regularised meta-regression.
+- @vanlissa2020small: MetaForest.
+
+**Software**
+
+- @viechtbauer2010conducting: the `metafor` paper; with the package documentation, it covers the software used throughout.

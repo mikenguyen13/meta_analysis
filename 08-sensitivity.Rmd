@@ -669,4 +669,43 @@ Treating influence thresholds as significance tests and deleting every flagged s
 
 ## Further reading {#sec-sensitivity-reading}
 
-@viechtbauer2010outlier is the standard reference for outlier and influence diagnostics in random- and mixed-effects meta-analysis. @baujat2002graphical, @olkin2012gosh, @galbraith1988note, and @labbe1987meta introduced the Baujat, GOSH, radial, and L'Abbé plots, and @lau1992cumulative showed what cumulative meta-analysis can reveal. @wetterslev2008trial and @wetterslev2009estimating introduced trial sequential analysis and the diversity-adjusted information size, building on @pogue1997cumulating and the spending functions of @lan1983discrete; @kulinskaya2013trial and @higgins2010sequential discuss the difficulties of sequential random-effects meta-analysis, and @atal2019statistical define the fragility index of a meta-analysis, extending the trial-level index of @walsh2014statistical; @lin2022assessing describe the `fragility` package. @veroniki2015methods review estimators of the between-study variance and @langan2018comparison compare them by simulation; @viechtbauer2005bias studies the bias and efficiency of the main estimators. @efron1994introduction is the classic introduction to the bootstrap. For missing participant data, @mavridis2020dealing give the best overview; @higgins2008imputation and @white2008allowing introduced the IMOR and its two-stage treatment with uncertainty, @mavridis2015allowing the IMDoM and the extension to networks, and @spineli2021quantifying the robustness index. @steegen2016increasing and @simonsohn2020specification introduced multiverse and specification-curve analysis, and @voracek2019which adapted them to meta-analysis. @harrer2021doing give an applied treatment of many of these diagnostics in R.
+**Outliers, influence and diagnostic plots**
+
+- @viechtbauer2010outlier: the standard reference for outlier and influence diagnostics in random- and mixed-effects meta-analysis.
+- @baujat2002graphical, @olkin2012gosh, @galbraith1988note, and @labbe1987meta: introduced the Baujat, GOSH, radial, and L'Abbé plots.
+
+**Cumulative and sequential meta-analysis**
+
+- @lau1992cumulative: what cumulative meta-analysis can reveal.
+- @wetterslev2008trial and @wetterslev2009estimating: trial sequential analysis and the diversity-adjusted information size.
+- @pogue1997cumulating and @lan1983discrete: the earlier work and spending functions that trial sequential analysis builds on.
+- @kulinskaya2013trial and @higgins2010sequential: the difficulties of sequential random-effects meta-analysis.
+
+**Fragility**
+
+- @atal2019statistical: the fragility index of a meta-analysis.
+- @walsh2014statistical: the trial-level fragility index it extends.
+- @lin2022assessing: the `fragility` package.
+
+**Heterogeneity estimators and the bootstrap**
+
+- @veroniki2015methods: review of estimators of the between-study variance.
+- @langan2018comparison: simulation comparison of those estimators.
+- @viechtbauer2005bias: bias and efficiency of the main estimators.
+- @efron1994introduction: the classic introduction to the bootstrap.
+
+**Missing participant data**
+
+- @mavridis2020dealing: the best overview.
+- @higgins2008imputation and @white2008allowing: the IMOR and its two-stage treatment with uncertainty.
+- @mavridis2015allowing: the IMDoM and the extension to networks.
+- @spineli2021quantifying: the robustness index.
+
+**Multiverse and specification-curve analysis**
+
+- @steegen2016increasing and @simonsohn2020specification: introduced multiverse and specification-curve analysis.
+- @voracek2019which: adapted them to meta-analysis.
+
+**Applied guide**
+
+- @harrer2021doing: applied treatment of many of these diagnostics in R.

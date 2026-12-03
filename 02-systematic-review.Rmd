@@ -849,13 +849,21 @@ makes the review impossible to verify or update.
 
 ## Further reading {#sec-systematic-review-reading}
 
-The Cochrane Handbook [@higgins2019cochrane] is the reference for every step in this chapter,
-with chapters on searching, selecting studies, collecting data, and assessing risk of bias, and
-@cooper2019handbook covers the same ground for the social and behavioral sciences. The PRISMA
-2020 statement and its explanation and elaboration paper [@page2021prisma;
-@page2021prismaelaboration] are essential reading before writing a protocol, because the
-reporting items show what must be planned. For searching, see @mcgowan2016press and
-@rethlefsen2021prismas; for risk of bias, the original papers for RoB 2 [@sterne2019rob] and
-ROBINS-I [@sterne2016robinsi] explain the reasoning behind each domain. @vandeschoot2021open and
-@callaghan2020statistical are good entry points to active learning and stopping rules, and the
-series beginning with @elliott2017living introduces living systematic reviews.
+**Handbooks and reporting standards**
+
+- @higgins2019cochrane: the Cochrane Handbook, the reference for every step in this chapter (searching, selecting studies, collecting data, risk of bias).
+- @cooper2019handbook: the same ground for the social and behavioral sciences.
+- @page2021prisma and @page2021prismaelaboration: PRISMA 2020 statement and its explanation and elaboration; read before writing a protocol, since the reporting items show what must be planned.
+
+**Searching**
+
+- @mcgowan2016press and @rethlefsen2021prismas: guidance on literature searching.
+
+**Risk of bias**
+
+- @sterne2019rob (RoB 2) and @sterne2016robinsi (ROBINS-I): the original papers, which explain the reasoning behind each domain.
+
+**Automation and living reviews**
+
+- @vandeschoot2021open and @callaghan2020statistical: entry points to active learning and stopping rules.
+- @elliott2017living: first paper in the series introducing living systematic reviews.

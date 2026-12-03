@@ -499,4 +499,24 @@ The most common error is still to ignore dependence and analyse all effect sizes
 
 ## Further reading {#sec-dependent-reading}
 
-@lopezlopez2018dealing survey strategies for effect-size multiplicity. @vandennoortgate2012three, @konstantopoulos2011fixed, and @cheung2014modeling develop the three-level model, and @assink2016fitting give a step-by-step tutorial in `metafor`. @hedges2010robust introduced robust variance estimation for meta-regression; @tipton2015small and @tipton2015smallsample developed the small-sample corrections for single coefficients and multiple-contrast tests, and @pustejovsky2017small the CR2 methods underlying `clubSandwich`. @pustejovsky2021meta expand the range of working models (CE, CHE, SCE, and their refinements) and make the case for CHE, and @joshi2022cluster introduce cluster wild bootstrap tests for meta-analysis with few studies. @olkin1990testing derive the covariances of correlated correlations, and the Cochrane Handbook [@higgins2019cochrane] covers unit-of-analysis issues in multi-arm and other non-standard trial designs.
+**Overview**
+
+- @lopezlopez2018dealing: survey of strategies for effect-size multiplicity.
+
+**Three-level models**
+
+- @vandennoortgate2012three, @konstantopoulos2011fixed, and @cheung2014modeling: development of the three-level model.
+- @assink2016fitting: step-by-step tutorial in `metafor`.
+
+**Robust variance estimation**
+
+- @hedges2010robust: introduced robust variance estimation for meta-regression.
+- @tipton2015small and @tipton2015smallsample: small-sample corrections for single coefficients and multiple-contrast tests.
+- @pustejovsky2017small: the CR2 methods underlying `clubSandwich`.
+- @pustejovsky2021meta: a wider range of working models (CE, CHE, SCE, and refinements) and the case for CHE.
+- @joshi2022cluster: cluster wild bootstrap tests for meta-analysis with few studies.
+
+**Correlated estimates and trial designs**
+
+- @olkin1990testing: covariances of correlated correlations.
+- @higgins2019cochrane: the Cochrane Handbook on unit-of-analysis issues in multi-arm and other non-standard trial designs.

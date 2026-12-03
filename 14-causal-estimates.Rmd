@@ -585,4 +585,31 @@ Causal designs identify different estimands: RCTs the ATE in the experimental sa
 
 ## Further reading {#sec-causal-reading}
 
-@stanley2012metaregression is the standard text on meta-regression analysis in economics and business, and @irsova2023metaanalysis is an up-to-date practitioner's guide; the MAER-Net guidelines are @havranek2020reporting. On publication selection in economics, read @brodeur2016star, @brodeur2020methods, @ioannidis2017power and @andrews2019identification, and for the estimators @stanley2007metaregression, @stanley2013metaregression and @stanley2017finding. For partial correlations, see @vanaert2023critical and @stanley2024metaanalyses. @turner2008bias is the key reference for bias modeling. On spurious precision and MAIVE, read @irsova2025spurious; on selection models with dependent estimates, @pustejovsky2026estimation; on unmeasured confounding in meta-analyses, @vanderweele2017sensitivity, @mathur2019sensitivity and @mathur2020robust; on transporting trial results to a target population, @dahabreh2020toward. On generalizability, @meager2019understanding and @meager2022aggregating show what Bayesian hierarchical models can do with a small number of RCTs, and @vivalt2020much and @allcott2015site document heterogeneity and site selection in program evaluation. For the designs themselves, @imbens1994identification, @imbens2008regression, @roth2023whats and @abadie2010synthetic are good starting points.
+**Texts and guidelines**
+
+- @stanley2012metaregression: the standard text on meta-regression analysis in economics and business.
+- @irsova2023metaanalysis: an up-to-date practitioner's guide.
+- @havranek2020reporting: the MAER-Net guidelines.
+
+**Publication selection and estimators**
+
+- @brodeur2016star, @brodeur2020methods, @ioannidis2017power, and @andrews2019identification: publication selection in economics.
+- @stanley2007metaregression, @stanley2013metaregression, and @stanley2017finding: the estimators.
+- @vanaert2023critical and @stanley2024metaanalyses: partial correlations.
+- @irsova2025spurious: spurious precision and MAIVE.
+- @pustejovsky2026estimation: selection models with dependent estimates.
+
+**Bias, confounding and transportability**
+
+- @turner2008bias: the key reference for bias modeling.
+- @vanderweele2017sensitivity, @mathur2019sensitivity, and @mathur2020robust: unmeasured confounding in meta-analyses.
+- @dahabreh2020toward: transporting trial results to a target population.
+
+**Generalizability**
+
+- @meager2019understanding and @meager2022aggregating: what Bayesian hierarchical models can do with a small number of RCTs.
+- @vivalt2020much and @allcott2015site: heterogeneity and site selection in program evaluation.
+
+**Causal designs**
+
+- @imbens1994identification, @imbens2008regression, @roth2023whats, and @abadie2010synthetic: good starting points on the designs themselves.

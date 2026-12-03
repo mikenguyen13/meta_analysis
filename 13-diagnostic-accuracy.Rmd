@@ -514,4 +514,22 @@ Calibration is a different story. The summary O:E ratio is `r sprintf("%.2f", vm
 
 ## Further reading {#sec-dta-reading}
 
-The Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy [@deeks2023cochrane] is the authoritative guide to the whole review process, from question formulation to presentation of findings. @leeflang2008systematic give a concise introduction for clinical readers. The foundational modelling papers are @reitsma2005bivariate, @rutter2001hierarchical, @harbord2006unification and @chu2006bivariate; @arends2008bivariate discuss the different SROC curves implied by the bivariate model, and @riley2007bivariate the estimation of the between-study correlation. @takwoingi2015performance give practical guidance for few studies and sparse data, and @harbord2008empirical and @dinnes2016moses document why the Moses-Littenberg method should be retired. The `mada` approach and its extension to other transformations are described by @doebler2012mixed. For thresholds, see @steinhauser2016modelling; for publication bias, @deeks2005performance. Reporting and quality assessment are covered by @whiting2011quadas2, @bossuyt2015stard and @mcinnes2018preferred.
+**Guides**
+
+- @deeks2023cochrane: the Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy, the authoritative guide from question formulation to presentation of findings.
+- @leeflang2008systematic: a concise introduction for clinical readers.
+
+**Models**
+
+- @reitsma2005bivariate, @rutter2001hierarchical, @harbord2006unification, and @chu2006bivariate: the foundational modelling papers.
+- @arends2008bivariate: the different SROC curves implied by the bivariate model.
+- @riley2007bivariate: estimation of the between-study correlation.
+- @takwoingi2015performance: practical guidance for few studies and sparse data.
+- @harbord2008empirical and @dinnes2016moses: why the Moses-Littenberg method should be retired.
+- @doebler2012mixed: the `mada` approach and its extension to other transformations.
+
+**Thresholds, publication bias and reporting**
+
+- @steinhauser2016modelling: thresholds.
+- @deeks2005performance: publication bias.
+- @whiting2011quadas2, @bossuyt2015stard, and @mcinnes2018preferred: reporting and quality assessment.
