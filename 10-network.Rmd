@@ -623,4 +623,30 @@ The recommendation of group counselling is most sensitive to the evidence compar
 
 ## Further reading {#sec-network-reading}
 
-@dias2018network is the most complete treatment of Bayesian NMA for decision making, building on the NICE Decision Support Unit technical documents [@dias2012evidence; @dias2013evidence]. The Cochrane Handbook chapter by @chaimani2019undertaking is a concise guide to planning and conducting a network meta-analysis within a systematic review. @salanti2012indirect and @cipriani2013conceptual discuss the conceptual assumptions and the main controversies. For the frequentist theory, read @rucker2012network and the `netmeta` software paper by @balduzzi2023netmeta; for multi-arm trials, @rucker2014reduce. Inconsistency models are covered by @higgins2012consistency, @white2012consistency and @dias2010checking. @white2019comparison compares contrast-based and arm-based models. Component NMA is introduced by @welton2009mixed and @rucker2019network. Population-adjusted comparisons with individual data are developed in @phillippo2020multilevel, and @remiroazocar2021methods compare MAIC, STC, and unadjusted comparisons by simulation. For certainty of evidence and reporting, see @nikolakopoulou2020cinema, @puhan2014grade and @hutton2015prisma.
+**Core references**
+
+- @dias2018network: the most complete treatment of Bayesian NMA for decision making.
+- @dias2012evidence and @dias2013evidence: the NICE Decision Support Unit technical documents it builds on.
+- @chaimani2019undertaking: Cochrane Handbook chapter; concise guide to planning and conducting an NMA within a systematic review.
+- @salanti2012indirect and @cipriani2013conceptual: the conceptual assumptions and the main controversies.
+
+**Frequentist NMA**
+
+- @rucker2012network: the frequentist theory.
+- @balduzzi2023netmeta: the `netmeta` software paper.
+- @rucker2014reduce: multi-arm trials.
+
+**Inconsistency and model choice**
+
+- @higgins2012consistency, @white2012consistency, and @dias2010checking: inconsistency models.
+- @white2019comparison: contrast-based versus arm-based models.
+
+**Extensions**
+
+- @welton2009mixed and @rucker2019network: component NMA.
+- @phillippo2020multilevel: population-adjusted comparisons with individual data.
+- @remiroazocar2021methods: simulation comparison of MAIC, STC, and unadjusted comparisons.
+
+**Certainty of evidence and reporting**
+
+- @nikolakopoulou2020cinema, @puhan2014grade, and @hutton2015prisma: certainty of evidence and reporting.

@@ -660,4 +660,31 @@ Several errors recur in published meta-analyses. Choosing between common-effect 
 
 ## Further reading {#sec-models-reading}
 
-@borenstein2021introduction give a conceptual introduction to the common-effect and random-effects models and to heterogeneity statistics, and @borenstein2017basics explain concisely why $I^2$ should not be used to describe the dispersion of effects. @higgins2009reevaluation and @rice2017reevaluation are complementary re-evaluations of the random-effects and fixed-effects models from the perspective of what is being estimated. @veroniki2015methods review estimators of $\tau^2$ and their confidence intervals, and @langan2018comparison report the most extensive simulation comparison. @inthout2014hartung and @jackson2017hartung cover the HKSJ method and its limitations, @riley2011interpretation and @inthout2016plea make the case for prediction intervals, and @bender2018methods discuss the case of very few studies. @jackson2013confidence explains the family of generalized $Q$ intervals for $\tau^2$. @hedges2001power and @jackson2017power cover power analysis for meta-analysis, and @beath2014finite and @lee2007flexible relax the normality of the random effects. For rare events, @stijnen2010random introduce the GLMMs implemented in `rma.glmm()` and @efthimiou2018practical give a practical guide. @viechtbauer2010conducting and @balduzzi2019how document the `metafor` and `meta` packages used in this chapter.
+**Models and what they estimate**
+
+- @borenstein2021introduction: conceptual introduction to common-effect and random-effects models and heterogeneity statistics.
+- @borenstein2017basics: concise explanation of why $I^2$ should not be used to describe the dispersion of effects.
+- @higgins2009reevaluation and @rice2017reevaluation: complementary re-evaluations of random- vs fixed-effects models by estimand.
+
+**Estimating $\tau^2$**
+
+- @veroniki2015methods: review of $\tau^2$ estimators and their confidence intervals.
+- @langan2018comparison: the most extensive simulation comparison.
+- @jackson2013confidence: the family of generalized $Q$ intervals for $\tau^2$.
+
+**Inference, prediction and power**
+
+- @inthout2014hartung and @jackson2017hartung: the HKSJ method and its limitations.
+- @riley2011interpretation and @inthout2016plea: the case for prediction intervals.
+- @bender2018methods: the case of very few studies.
+- @hedges2001power and @jackson2017power: power analysis for meta-analysis.
+
+**Extensions**
+
+- @beath2014finite and @lee2007flexible: relaxing the normality of the random effects.
+- @stijnen2010random: the GLMMs for rare events implemented in `rma.glmm()`.
+- @efthimiou2018practical: practical guide to rare events.
+
+**Software**
+
+- @viechtbauer2010conducting and @balduzzi2019how: the `metafor` and `meta` packages used in this chapter.

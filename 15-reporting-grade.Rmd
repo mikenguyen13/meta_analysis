@@ -672,15 +672,28 @@ both more likely and harder to detect.
 
 ## Further reading {#sec-reporting-reading}
 
-The GRADE series in the *Journal of Clinical Epidemiology*, beginning with @guyatt2011grade1, is
-the primary source; @balshem2011grade on rating certainty, the domain papers
-[@guyatt2011grade4; @guyatt2011grade5; @guyatt2011grade6; @guyatt2011grade7; @guyatt2011grade8;
-@guyatt2011grade9], and @guyatt2013grade12 on Summary of Findings tables are the most useful for
-analysts. The updated guidance on imprecision [@zeng2022grade; @schunemann2022grade] and on the
-construct of certainty [@hultcrantz2017grade] reflects current practice. For reporting, read the
-PRISMA 2020 statement and its explanation and elaboration [@page2021prisma;
-@page2021prismaelaboration] and, in psychology, @appelbaum2018journal. @riley2011interpretation
-and @inthout2016plea make the case for prediction intervals, and @lakens2016reproducibility and
-@polanin2020transparency discuss reproducibility. The Cochrane Handbook [@higgins2019cochrane]
-has chapters on Summary of Findings tables and on interpreting results that complement this
-chapter.
+**GRADE**
+
+- @guyatt2011grade1: first paper of the GRADE series in the *Journal of Clinical Epidemiology*, the primary source.
+- @balshem2011grade: rating certainty (most useful for analysts).
+- The domain papers (most useful for analysts):
+    - @guyatt2011grade4: risk of bias.
+    - @guyatt2011grade5: publication bias.
+    - @guyatt2011grade6: imprecision.
+    - @guyatt2011grade7: inconsistency.
+    - @guyatt2011grade8: indirectness.
+    - @guyatt2011grade9: rating up the certainty of evidence.
+- @guyatt2013grade12: Summary of Findings tables (most useful for analysts).
+- @zeng2022grade and @schunemann2022grade: updated guidance on imprecision, reflecting current practice.
+- @hultcrantz2017grade: the construct of certainty, reflecting current practice.
+
+**Reporting**
+
+- @page2021prisma and @page2021prismaelaboration: the PRISMA 2020 statement and its explanation and elaboration.
+- @appelbaum2018journal: reporting in psychology.
+
+**Interpretation and reproducibility**
+
+- @riley2011interpretation and @inthout2016plea: the case for prediction intervals.
+- @lakens2016reproducibility and @polanin2020transparency: reproducibility.
+- @higgins2019cochrane: Cochrane Handbook chapters on Summary of Findings tables and on interpreting results, which complement this chapter.

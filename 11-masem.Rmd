@@ -849,4 +849,32 @@ MASEM tests multivariate theories, including mediation and latent-variable struc
 
 ## Further reading {#sec-masem-reading}
 
-@cheung2015metaanalysis is the standard book-length treatment of meta-analysis as SEM, including TSSEM and the `metaSEM` package; @jak2015metaanalytic is a concise introduction. The foundational articles are @cheung2005meta on TSSEM, @cheung2013 and @cheung2016 on fixed and random-effects MASEM, and @jak2020meta on one-stage MASEM with moderators, with a practical tutorial in @jak2021metaanalytic. For management and strategy researchers, @bergh2016using give step-by-step guidance and an empirical illustration, and @steinmetz2022meta review recent developments and the causal-inference issues. @cheung2017 discuss applications in health psychology. The exchange between @yu2016problem, @cheung2018issues and @yu2018heterogeneity is essential reading on what MASEM estimates under heterogeneity. @cheung2016 compare correlation-based and parameter-based MASEM, @oort2016maximum propose ML MASEM, @ke2019bayesian develop a Bayesian MASEM with random structural parameters, @wilson2016fitting describe the three-level stage 1 for dependent correlations, and @bilici2025six evaluate the main strategies for dependence by simulation.
+**Books and introductions**
+
+- @cheung2015metaanalysis: the standard book-length treatment of meta-analysis as SEM, including TSSEM and the `metaSEM` package.
+- @jak2015metaanalytic: a concise introduction.
+
+**Foundational articles**
+
+- @cheung2005meta: TSSEM.
+- @cheung2013 and @cheung2016: fixed- and random-effects MASEM.
+- @jak2020meta: one-stage MASEM with moderators.
+- @jak2021metaanalytic: a practical tutorial.
+
+**Applications**
+
+- @bergh2016using: step-by-step guidance and an empirical illustration for management and strategy researchers.
+- @steinmetz2022meta: recent developments and the causal-inference issues.
+- @cheung2017: applications in health psychology.
+
+**MASEM under heterogeneity**
+
+- @yu2016problem, @cheung2018issues, and @yu2018heterogeneity: essential exchange on what MASEM estimates under heterogeneity.
+
+**Alternative approaches and dependence**
+
+- @cheung2016: correlation-based versus parameter-based MASEM.
+- @oort2016maximum: ML MASEM.
+- @ke2019bayesian: Bayesian MASEM with random structural parameters.
+- @wilson2016fitting: three-level stage 1 for dependent correlations.
+- @bilici2025six: simulation evaluation of the main strategies for dependence.

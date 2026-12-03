@@ -860,12 +860,21 @@ Priors must be specified on the scale of the effect measure.
 
 ## Further reading {#sec-bayesian-reading}
 
-@sutton2001bayesian is a broad review of Bayesian methods in evidence synthesis, and
-@higgins2009reevaluation a thoughtful treatment of random-effects meta-analysis from a Bayesian
-perspective, with emphasis on prediction. @gelman2013bayesian (chapter 5) covers hierarchical
-models in general, and @gelman2006prior the choice of priors for variance parameters.
-@rover2020bayesian documents `bayesmeta` and its computational approach, and @rover2021weakly is
-the most thorough discussion of priors for heterogeneity. @turner2015predictive and
-@rhodes2015predictive provide the empirical priors. For Bayesian model averaging, start with the
-tutorial of @gronau2021primer; @bartos2021bayesian adapts the approach to medicine.
-@kruschke2021bayesian gives the reporting checklist.
+**Overviews**
+
+- @sutton2001bayesian: broad review of Bayesian methods in evidence synthesis.
+- @higgins2009reevaluation: random-effects meta-analysis from a Bayesian perspective, with emphasis on prediction.
+- @gelman2013bayesian (chapter 5): hierarchical models in general.
+
+**Priors and software**
+
+- @gelman2006prior: choice of priors for variance parameters.
+- @rover2020bayesian: the `bayesmeta` package and its computational approach.
+- @rover2021weakly: the most thorough discussion of priors for heterogeneity.
+- @turner2015predictive and @rhodes2015predictive: the empirical priors.
+
+**Model averaging and reporting**
+
+- @gronau2021primer: tutorial on Bayesian model averaging; start here.
+- @bartos2021bayesian: the approach adapted to medicine.
+- @kruschke2021bayesian: the reporting checklist.
