@@ -347,7 +347,7 @@ summary(tam_fem)
 #>        Estimate Std.Error z value Pr(>|z|)    
 #> S[1,2]  0.52125   0.00607    85.9   <2e-16 ***
 #> S[1,3]  0.64022   0.00491   130.4   <2e-16 ***
-#> S[1,4]  0.56399   0.00573    98.5   <2e-16 ***
+#> S[1,4]  0.56399   0.00573    98.4   <2e-16 ***
 #> S[2,3]  0.56528   0.00568    99.6   <2e-16 ***
 #> S[2,4]  0.44060   0.00671    65.7   <2e-16 ***
 #> S[3,4]  0.57448   0.00565   101.6   <2e-16 ***
@@ -1020,8 +1020,8 @@ summary(os_fit0, fitIndices = TRUE)
 #> TLI: 0.8239   (also known as NNFI) 
 #> RMSEA:  0.01139  [95% CI (0.003446, 0.02035)]
 #> Prob(RMSEA <= 0.05): 1
-#> timestamp: 2026-12-01 21:54:27 
-#> Wall clock time: 0.1436 secs 
+#> timestamp: 2026-12-22 23:32:19 
+#> Wall clock time: 0.0994 secs 
 #> optimizer:  SLSQP 
 #> OpenMx version number: 2.22.11 
 #> Need help?  See help(mxSummary)

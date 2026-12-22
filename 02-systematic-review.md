@@ -485,6 +485,15 @@ Practical guidance on integrating these tools, including how to build the traini
 to truncate screening, is given by @hamel2021guidance. Whatever tool is used, the stopping
 rule and its justification belong in the protocol and the report.
 
+A safe stopping rule can use up much of the saving that good ranking promises. In a preprint,
+@jo2026label ranked records with a low-cost AI model that needs no screening labels, then applied
+the criterion of @callaghan2020statistical with a 95% recall target. The combination reached the
+target in all 51 reviews examined, but reviewers still had to read 86% to 88% of the records on
+average. Replacing the default ASReview ranking with the AI ranking reduced reading by only 2.5
+percentage points in one set of 23 reviews and 0.9 points in the other 28, where the confidence
+interval included zero. A fixed score threshold read far fewer records but fell below 95% recall in
+3 of those 28 reviews. The stopping analysis was post hoc.
+
 ### Large language models {#sec-systematic-review-llm}
 
 Since 2023, large language models (LLMs) have been evaluated as screeners and data extractors,

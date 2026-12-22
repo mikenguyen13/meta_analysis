@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Chapter 2 The Systematic Review Workflow | Meta-Analysis: A Practical and Modern Guide with R</title>
 <meta name="author" content="Mike Nguyen">
@@ -681,6 +682,14 @@ work; <span class="citation">Boetje and Schoot (<a href="sec-references.html#ref
 Practical guidance on integrating these tools, including how to build the training set and when
 to truncate screening, is given by <span class="citation">Hamel et al. (<a href="sec-references.html#ref-hamel2021guidance">2021</a>)</span>. Whatever tool is used, the stopping
 rule and its justification belong in the protocol and the report.</p>
+<p>A safe stopping rule can use up much of the saving that good ranking promises. In a preprint,
+<span class="citation">Jo et al. (<a href="sec-references.html#ref-jo2026label">2026</a>)</span> ranked records with a low-cost AI model that needs no screening labels, then applied
+the criterion of <span class="citation">Callaghan and Müller-Hansen (<a href="sec-references.html#ref-callaghan2020statistical">2020</a>)</span> with a 95% recall target. The combination reached the
+target in all 51 reviews examined, but reviewers still had to read 86% to 88% of the records on
+average. Replacing the default ASReview ranking with the AI ranking reduced reading by only 2.5
+percentage points in one set of 23 reviews and 0.9 points in the other 28, where the confidence
+interval included zero. A fixed score threshold read far fewer records but fell below 95% recall in
+3 of those 28 reviews. The stopping analysis was post hoc.</p>
 </div>
 <div id="sec-systematic-review-llm" class="section level3" number="2.7.2">
 <h3>
@@ -1395,7 +1404,7 @@ series beginning with <span class="citation">Elliott et al. (<a href="sec-refere
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 
   <div class="col-12 col-md-6 mt-3">
-    <p>"<strong>Meta-Analysis: A Practical and Modern Guide with R</strong>" was written by Mike Nguyen. It was last built on 2026-12-01.</p>
+    <p>"<strong>Meta-Analysis: A Practical and Modern Guide with R</strong>" was written by Mike Nguyen. It was last built on 2026-12-22.</p>
   </div>
 
   <div class="col-12 col-md-6 mt-3">

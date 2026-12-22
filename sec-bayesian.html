@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Chapter 9 Bayesian Meta-Analysis | Meta-Analysis: A Practical and Modern Guide with R</title>
 <meta name="author" content="Mike Nguyen">
@@ -888,11 +889,11 @@ at zero automatically.</p>
 <span><span class="co">#&gt; Multilevel Hyperparameters:</span></span>
 <span><span class="co">#&gt; ~study (Number of levels: 13) </span></span>
 <span><span class="co">#&gt;               Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS</span></span>
-<span><span class="co">#&gt; sd(Intercept)     0.57      0.14     0.35     0.89 1.00     1512     2141</span></span>
+<span><span class="co">#&gt; sd(Intercept)     0.57      0.14     0.34     0.89 1.00     1236     1707</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Regression Coefficients:</span></span>
 <span><span class="co">#&gt;           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS</span></span>
-<span><span class="co">#&gt; Intercept    -0.69      0.18    -1.05    -0.34 1.01      797     1402</span></span>
+<span><span class="co">#&gt; Intercept    -0.69      0.18    -1.04    -0.35 1.00     1044     1308</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Further Distributional Parameters:</span></span>
 <span><span class="co">#&gt;       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS</span></span>
@@ -925,8 +926,8 @@ should be zero, and if they are not, increasing <code>adapt_delta</code> is the 
 <span><span class="co">#&gt; # A tibble: 2 × 8</span></span>
 <span><span class="co">#&gt;   variable              mean    sd `2.5%` `97.5%`  rhat ess_bulk ess_tail</span></span>
 <span><span class="co">#&gt;   &lt;chr&gt;                &lt;dbl&gt; &lt;dbl&gt;  &lt;dbl&gt;   &lt;dbl&gt; &lt;dbl&gt;    &lt;dbl&gt;    &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1 b_Intercept         -0.692 0.181 -1.05   -0.344  1.01     797.    1402.</span></span>
-<span><span class="co">#&gt; 2 sd_study__Intercept  0.570 0.141  0.348   0.887  1.00    1512.    2141.</span></span>
+<span><span class="co">#&gt; 1 b_Intercept         -0.689 0.177 -1.04   -0.351  1.00    1044.    1308.</span></span>
+<span><span class="co">#&gt; 2 sd_study__Intercept  0.566 0.139  0.340   0.887  1.00    1236.    1707.</span></span>
 <span><span class="va">n_div</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/sum.html">sum</a></span><span class="op">(</span><span class="fu"><a href="https://mc-stan.org/bayesplot/reference/bayesplot-extractors.html">nuts_params</a></span><span class="op">(</span><span class="va">fit_re</span><span class="op">)</span><span class="op">$</span><span class="va">Value</span><span class="op">[</span><span class="fu"><a href="https://mc-stan.org/bayesplot/reference/bayesplot-extractors.html">nuts_params</a></span><span class="op">(</span><span class="va">fit_re</span><span class="op">)</span><span class="op">$</span><span class="va">Parameter</span> <span class="op">==</span> <span class="st">"divergent__"</span><span class="op">]</span><span class="op">)</span></span>
 <span><span class="va">n_div</span></span>
 <span><span class="co">#&gt; [1] 0</span></span></code></pre></div>
@@ -1025,16 +1026,16 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <td align="left">Vandiviere1973</td>
 <td align="right">-1.62</td>
 <td align="right">0.47</td>
-<td align="right">-1.23</td>
-<td align="right">-2.01</td>
+<td align="right">-1.21</td>
+<td align="right">-1.97</td>
 <td align="right">-0.49</td>
 </tr>
 <tr class="even">
 <td align="left">Ferguson1949</td>
 <td align="right">-1.59</td>
 <td align="right">0.44</td>
-<td align="right">-1.24</td>
-<td align="right">-1.96</td>
+<td align="right">-1.22</td>
+<td align="right">-1.97</td>
 <td align="right">-0.53</td>
 </tr>
 <tr class="odd">
@@ -1042,14 +1043,14 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <td align="right">-1.44</td>
 <td align="right">0.14</td>
 <td align="right">-1.39</td>
-<td align="right">-1.67</td>
+<td align="right">-1.66</td>
 <td align="right">-1.12</td>
 </tr>
 <tr class="even">
 <td align="left">Rosenthal1961</td>
 <td align="right">-1.37</td>
 <td align="right">0.27</td>
-<td align="right">-1.24</td>
+<td align="right">-1.23</td>
 <td align="right">-1.72</td>
 <td align="right">-0.74</td>
 </tr>
@@ -1058,16 +1059,16 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <td align="right">-1.35</td>
 <td align="right">0.64</td>
 <td align="right">-0.96</td>
-<td align="right">-1.86</td>
-<td align="right">-0.15</td>
+<td align="right">-1.85</td>
+<td align="right">-0.13</td>
 </tr>
 <tr class="even">
 <td align="left">Aronson1948</td>
 <td align="right">-0.89</td>
 <td align="right">0.57</td>
-<td align="right">-0.79</td>
+<td align="right">-0.78</td>
 <td align="right">-1.61</td>
-<td align="right">0.00</td>
+<td align="right">0.05</td>
 </tr>
 <tr class="odd">
 <td align="left">Stein1953</td>
@@ -1082,24 +1083,24 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <td align="right">-0.47</td>
 <td align="right">0.24</td>
 <td align="right">-0.51</td>
-<td align="right">-0.94</td>
-<td align="right">-0.08</td>
+<td align="right">-0.93</td>
+<td align="right">-0.06</td>
 </tr>
 <tr class="odd">
 <td align="left">Comstock1974</td>
 <td align="right">-0.34</td>
 <td align="right">0.11</td>
 <td align="right">-0.35</td>
-<td align="right">-0.56</td>
-<td align="right">-0.15</td>
+<td align="right">-0.57</td>
+<td align="right">-0.14</td>
 </tr>
 <tr class="even">
 <td align="left">Frimodt-Moller1973</td>
 <td align="right">-0.22</td>
 <td align="right">0.23</td>
-<td align="right">-0.28</td>
-<td align="right">-0.71</td>
-<td align="right">0.13</td>
+<td align="right">-0.29</td>
+<td align="right">-0.68</td>
+<td align="right">0.12</td>
 </tr>
 <tr class="odd">
 <td align="left">Comstock1976</td>
@@ -1107,7 +1108,7 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <td align="right">0.27</td>
 <td align="right">-0.15</td>
 <td align="right">-0.64</td>
-<td align="right">0.33</td>
+<td align="right">0.35</td>
 </tr>
 <tr class="even">
 <td align="left">TPT1980</td>
@@ -1115,15 +1116,15 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <td align="right">0.06</td>
 <td align="right">0.00</td>
 <td align="right">-0.12</td>
-<td align="right">0.13</td>
+<td align="right">0.12</td>
 </tr>
 <tr class="odd">
 <td align="left">Comstock1969</td>
 <td align="right">0.45</td>
 <td align="right">0.73</td>
-<td align="right">-0.28</td>
-<td align="right">-1.12</td>
-<td align="right">0.72</td>
+<td align="right">-0.29</td>
+<td align="right">-1.14</td>
+<td align="right">0.65</td>
 </tr>
 </tbody>
 </table></div>
@@ -1137,17 +1138,17 @@ Figure 9.6: Bayesian forest plot for the BCG trials. Points with thin lines are 
 <span><span class="fu"><a href="https://rdrr.io/r/base/colnames.html">rownames</a></span><span class="op">(</span><span class="va">pooled_sum</span><span class="op">)</span> <span class="op">&lt;-</span> <span class="va">pooled_sum</span><span class="op">$</span><span class="va">study</span></span>
 <span><span class="va">pooled_sum</span></span>
 <span><span class="co">#&gt;               study  median  lower   upper p_benefit</span></span>
-<span><span class="co">#&gt; New trial New trial -0.6996 -1.966  0.4890    0.8790</span></span>
-<span><span class="co">#&gt; Pooled       Pooled -0.6937 -1.045 -0.3441    0.9998</span></span></code></pre></div>
+<span><span class="co">#&gt; New trial New trial -0.6925 -1.918  0.5444    0.8810</span></span>
+<span><span class="co">#&gt; Pooled       Pooled -0.6905 -1.043 -0.3506    0.9985</span></span></code></pre></div>
 <p>The shrinkage is visible for imprecise trials with extreme estimates. The predictive
 distribution for a new trial is wide, with a 95% interval from
--1.97 to
-0.49 on the log risk ratio scale (risk ratios
-from about 0.14 to
-1.63). The probability that a new trial
+-1.92 to
+0.54 on the log risk ratio scale (risk ratios
+from about 0.15 to
+1.72). The probability that a new trial
 would show a benefit (<span class="math inline">\(\theta_{\text{new}} &lt; 0\)</span>) is
 0.88, noticeably lower than the probability
-that the average effect is beneficial (1.000). With heterogeneity this large, the average effect alone
+that the average effect is beneficial (0.999). With heterogeneity this large, the average effect alone
 is a misleading summary, a point that is easy to communicate with the posterior predictive
 distribution.</p>
 </div>
@@ -1177,12 +1178,12 @@ ratio per degree with high prior probability, a very wide range for this context
 <span><span class="co">#&gt; Multilevel Hyperparameters:</span></span>
 <span><span class="co">#&gt; ~study (Number of levels: 13) </span></span>
 <span><span class="co">#&gt;               Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS</span></span>
-<span><span class="co">#&gt; sd(Intercept)     0.31      0.14     0.09     0.62 1.00     1186     1852</span></span>
+<span><span class="co">#&gt; sd(Intercept)     0.31      0.15     0.10     0.65 1.00     1036     1965</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Regression Coefficients:</span></span>
 <span><span class="co">#&gt;           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS</span></span>
-<span><span class="co">#&gt; Intercept    -0.70      0.12    -0.95    -0.47 1.00     1793     2076</span></span>
-<span><span class="co">#&gt; ablat_c      -0.03      0.01    -0.04    -0.01 1.00     1653     1446</span></span>
+<span><span class="co">#&gt; Intercept    -0.69      0.12    -0.95    -0.46 1.00     1759     1686</span></span>
+<span><span class="co">#&gt; ablat_c      -0.03      0.01    -0.04    -0.01 1.00     1806     1799</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Further Distributional Parameters:</span></span>
 <span><span class="co">#&gt;       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS</span></span>
@@ -1216,7 +1217,7 @@ ratio per degree with high prior probability, a very wide range for this context
 <span><span class="co">#&gt; ---</span></span>
 <span><span class="co">#&gt; Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/mean.html">mean</a></span><span class="op">(</span><span class="fu"><a href="https://mc-stan.org/posterior/reference/draws_df.html">as_draws_df</a></span><span class="op">(</span><span class="va">fit_mr</span><span class="op">)</span><span class="op">$</span><span class="va">b_ablat_c</span> <span class="op">&lt;</span> <span class="fl">0</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] 0.9985</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] 0.9975</span></span></code></pre></div>
 <p>The posterior mean of the slope is <span class="math inline">\(-0.03\)</span> per degree (95% CrI <span class="math inline">\(-0.05\)</span> to <span class="math inline">\(-0.01\)</span>), essentially the
 same as the frequentist meta-regression, and the posterior probability that the slope is
 negative is close to one. The posterior mean of <span class="math inline">\(\tau\)</span> falls from 0.57 to 0.31: latitude accounts
@@ -1745,7 +1746,7 @@ tutorial of <span class="citation">Gronau et al. (<a href="sec-references.html#r
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 
   <div class="col-12 col-md-6 mt-3">
-    <p>"<strong>Meta-Analysis: A Practical and Modern Guide with R</strong>" was written by Mike Nguyen. It was last built on 2026-12-01.</p>
+    <p>"<strong>Meta-Analysis: A Practical and Modern Guide with R</strong>" was written by Mike Nguyen. It was last built on 2026-12-22.</p>
   </div>
 
   <div class="col-12 col-md-6 mt-3">

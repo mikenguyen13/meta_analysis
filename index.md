@@ -1,7 +1,7 @@
 ---
 title: "Meta-Analysis: A Practical and Modern Guide with R"
 author: "Mike Nguyen"
-date: "2026-12-01"
+date: "2026-12-22"
 documentclass: book
 bibliography: [references.bib, packages.bib]
 biblio-style: apalike

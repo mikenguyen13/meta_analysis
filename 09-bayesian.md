@@ -676,11 +676,11 @@ summary(fit_re)
 #> Multilevel Hyperparameters:
 #> ~study (Number of levels: 13) 
 #>               Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> sd(Intercept)     0.57      0.14     0.35     0.89 1.00     1512     2141
+#> sd(Intercept)     0.57      0.14     0.34     0.89 1.00     1236     1707
 #> 
 #> Regression Coefficients:
 #>           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> Intercept    -0.69      0.18    -1.05    -0.34 1.01      797     1402
+#> Intercept    -0.69      0.18    -1.04    -0.35 1.00     1044     1308
 #> 
 #> Further Distributional Parameters:
 #>       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
@@ -715,8 +715,8 @@ summarise_draws(as_draws_df(fit_re, variable = c("b_Intercept", "sd_study__Inter
 #> # A tibble: 2 × 8
 #>   variable              mean    sd `2.5%` `97.5%`  rhat ess_bulk ess_tail
 #>   <chr>                <dbl> <dbl>  <dbl>   <dbl> <dbl>    <dbl>    <dbl>
-#> 1 b_Intercept         -0.692 0.181 -1.05   -0.344  1.01     797.    1402.
-#> 2 sd_study__Intercept  0.570 0.141  0.348   0.887  1.00    1512.    2141.
+#> 1 b_Intercept         -0.689 0.177 -1.04   -0.351  1.00    1044.    1308.
+#> 2 sd_study__Intercept  0.566 0.139  0.340   0.887  1.00    1236.    1707.
 n_div <- sum(nuts_params(fit_re)$Value[nuts_params(fit_re)$Parameter == "divergent__"])
 n_div
 #> [1] 0
@@ -814,19 +814,19 @@ Table: (\#tab:bayes-brms-shrinkage)Observed and shrinkage estimates (posterior m
 
 |study              |    yi|  sei| theta| .lower| .upper|
 |:------------------|-----:|----:|-----:|------:|------:|
-|Vandiviere1973     | -1.62| 0.47| -1.23|  -2.01|  -0.49|
-|Ferguson1949       | -1.59| 0.44| -1.24|  -1.96|  -0.53|
-|Hart1977           | -1.44| 0.14| -1.39|  -1.67|  -1.12|
-|Rosenthal1961      | -1.37| 0.27| -1.24|  -1.72|  -0.74|
-|Rosenthal1960      | -1.35| 0.64| -0.96|  -1.86|  -0.15|
-|Aronson1948        | -0.89| 0.57| -0.79|  -1.61|   0.00|
+|Vandiviere1973     | -1.62| 0.47| -1.21|  -1.97|  -0.49|
+|Ferguson1949       | -1.59| 0.44| -1.22|  -1.97|  -0.53|
+|Hart1977           | -1.44| 0.14| -1.39|  -1.66|  -1.12|
+|Rosenthal1961      | -1.37| 0.27| -1.23|  -1.72|  -0.74|
+|Rosenthal1960      | -1.35| 0.64| -0.96|  -1.85|  -0.13|
+|Aronson1948        | -0.89| 0.57| -0.78|  -1.61|   0.05|
 |Stein1953          | -0.79| 0.08| -0.78|  -0.94|  -0.62|
-|Coetzee1968        | -0.47| 0.24| -0.51|  -0.94|  -0.08|
-|Comstock1974       | -0.34| 0.11| -0.35|  -0.56|  -0.15|
-|Frimodt-Moller1973 | -0.22| 0.23| -0.28|  -0.71|   0.13|
-|Comstock1976       | -0.02| 0.27| -0.15|  -0.64|   0.33|
-|TPT1980            |  0.01| 0.06|  0.00|  -0.12|   0.13|
-|Comstock1969       |  0.45| 0.73| -0.28|  -1.12|   0.72|
+|Coetzee1968        | -0.47| 0.24| -0.51|  -0.93|  -0.06|
+|Comstock1974       | -0.34| 0.11| -0.35|  -0.57|  -0.14|
+|Frimodt-Moller1973 | -0.22| 0.23| -0.29|  -0.68|   0.12|
+|Comstock1976       | -0.02| 0.27| -0.15|  -0.64|   0.35|
+|TPT1980            |  0.01| 0.06|  0.00|  -0.12|   0.12|
+|Comstock1969       |  0.45| 0.73| -0.29|  -1.14|   0.65|
 
 
 
@@ -840,19 +840,19 @@ pooled_sum <- pooled_draws |>
 rownames(pooled_sum) <- pooled_sum$study
 pooled_sum
 #>               study  median  lower   upper p_benefit
-#> New trial New trial -0.6996 -1.966  0.4890    0.8790
-#> Pooled       Pooled -0.6937 -1.045 -0.3441    0.9998
+#> New trial New trial -0.6925 -1.918  0.5444    0.8810
+#> Pooled       Pooled -0.6905 -1.043 -0.3506    0.9985
 ```
 
 The shrinkage is visible for imprecise trials with extreme estimates. The predictive
 distribution for a new trial is wide, with a 95% interval from
--1.97 to
-0.49 on the log risk ratio scale (risk ratios
-from about 0.14 to
-1.63). The probability that a new trial
+-1.92 to
+0.54 on the log risk ratio scale (risk ratios
+from about 0.15 to
+1.72). The probability that a new trial
 would show a benefit ($\theta_{\text{new}} < 0$) is
 0.88, noticeably lower than the probability
-that the average effect is beneficial (1.000). With heterogeneity this large, the average effect alone
+that the average effect is beneficial (0.999). With heterogeneity this large, the average effect alone
 is a misleading summary, a point that is easy to communicate with the posterior predictive
 distribution.
 
@@ -882,12 +882,12 @@ summary(fit_mr)
 #> Multilevel Hyperparameters:
 #> ~study (Number of levels: 13) 
 #>               Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> sd(Intercept)     0.31      0.14     0.09     0.62 1.00     1186     1852
+#> sd(Intercept)     0.31      0.15     0.10     0.65 1.00     1036     1965
 #> 
 #> Regression Coefficients:
 #>           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
-#> Intercept    -0.70      0.12    -0.95    -0.47 1.00     1793     2076
-#> ablat_c      -0.03      0.01    -0.04    -0.01 1.00     1653     1446
+#> Intercept    -0.69      0.12    -0.95    -0.46 1.00     1759     1686
+#> ablat_c      -0.03      0.01    -0.04    -0.01 1.00     1806     1799
 #> 
 #> Further Distributional Parameters:
 #>       Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
@@ -921,7 +921,7 @@ rma(yi, vi, mods = ~ ablat_c, data = bcg)
 #> ---
 #> Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
 mean(as_draws_df(fit_mr)$b_ablat_c < 0)
-#> [1] 0.9985
+#> [1] 0.9975
 ```
 
 The posterior mean of the slope is $-0.03$ per degree (95% CrI $-0.05$ to $-0.01$), essentially the
