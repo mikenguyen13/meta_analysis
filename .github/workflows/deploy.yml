@@ -14,7 +14,11 @@ concurrency:
 
 jobs:
   build-deploy:
-    runs-on: ubuntu-latest
+    # Pinned: Posit Package Manager has a prebuilt multinma for 24.04 (noble) but
+    # only its source for 26.04, and that source does not compile against
+    # StanHeaders 2.39.2 with RcppEigen 0.5.0.1. Move back to ubuntu-latest once
+    # a 26.04 binary exists.
+    runs-on: ubuntu-24.04
     timeout-minutes: 180
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
@@ -38,8 +42,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ${{ env.R_LIBS_USER }}
-          key: rlib-${{ runner.os }}-${{ hashFiles('DESCRIPTION') }}
-          restore-keys: rlib-${{ runner.os }}-
+          key: rlib-ubuntu-24.04-${{ hashFiles('DESCRIPTION') }}
+          restore-keys: rlib-ubuntu-24.04-
 
       # The JAGS stack is pinned. RoBMA and BayesTools require JAGS < 5 (Ubuntu
       # ships 4.3.2), but CRAN's rjags 5-x requires JAGS >= 5 and runjags
