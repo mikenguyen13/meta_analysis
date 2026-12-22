@@ -23,6 +23,11 @@ jobs:
     env:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       R_KEEP_PKG_SOURCE: no
+      # Packages come from this dated snapshot, so a build with an empty cache
+      # gets the same versions as the last good one. OpenMx 2.23.3 (2026-12-03)
+      # breaks the masem-subgroup chunk in chapter 11 ("aCov" is not positive
+      # definite). Check that chapter when moving the date forward.
+      PKG_SNAPSHOT: "2026-12-01"
     steps:
       - uses: actions/checkout@v4
 
@@ -42,8 +47,8 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ${{ env.R_LIBS_USER }}
-          key: rlib-ubuntu-24.04-${{ hashFiles('DESCRIPTION') }}
-          restore-keys: rlib-ubuntu-24.04-
+          key: rlib-ubuntu-24.04-${{ env.PKG_SNAPSHOT }}-${{ hashFiles('DESCRIPTION') }}
+          restore-keys: rlib-ubuntu-24.04-${{ env.PKG_SNAPSHOT }}-
 
       # The JAGS stack is pinned. RoBMA and BayesTools require JAGS < 5 (Ubuntu
       # ships 4.3.2), but CRAN's rjags 5-x requires JAGS >= 5 and runjags
@@ -54,6 +59,9 @@ jobs:
       - name: Install R packages
         shell: Rscript {0}
         run: |
+          options(repos = c(CRAN = paste0(
+            "https://packagemanager.posit.co/cran/__linux__/noble/",
+            Sys.getenv("PKG_SNAPSHOT"))))
           install.packages("pak", repos = sprintf(
             "https://r-lib.github.io/p/pak/stable/%s/%s/%s",
             .Platform$pkgType, R.Version()$os, R.Version()$arch))
@@ -68,6 +76,8 @@ jobs:
                              upgrade = TRUE)
           }
           pak::local_install_deps(upgrade = FALSE, dependencies = TRUE)
+          print(vapply(c("OpenMx", "metaSEM", "multinma"), function(p)
+            as.character(packageVersion(p)), ""))
           for (p in names(want)) stopifnot(as.character(packageVersion(p)) == want[[p]])
           library(rjags)
           library(RoBMA)
